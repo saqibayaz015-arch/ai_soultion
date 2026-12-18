@@ -1,0 +1,8 @@
+{
+  "name": "Kova Systems — AI Engineering & Automation Agency",
+  "description": "Custom AI agents, omnichannel chatbots, and end-to-end operational workflow automation engineered for production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
